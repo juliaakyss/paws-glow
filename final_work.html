@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOUR-GUIDE</title>
+    <style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body {
+        font-family: sans-serif;
+        color: #333;
+    }
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        background-color: #fff;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+    .logo {
+        font-size: 16px;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-family: serif;
+        letter-spacing: 1px;
+    }
+    .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 25px;
+    }
+    .nav-links a {
+        text-decoration: none;
+        color: #666;
+        font-size: 14px;
+    }
+    .social-icons {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .social-icons img {
+        width: 18px;
+        height: 18px;
+        cursor: pointer;
+        object-fit: contain;
+    }
+    .flex-section {
+        display: flex;
+        width: 100%;
+        min-height: 450px;
+    }
+    .box-50 {
+        width: 50%;
+    }
+    .box-25 {
+        width: 25%;
+    }
+    .box-75 {
+        width: 75%;
+    }
+    .content-box {
+        padding: 5% 6%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .content-box h1 {
+        font-size: 46px;
+        font-family: serif;
+        font-weight: normal;
+        margin-bottom: 30px;
+        color: #111;
+    }
+    .content-box h2 {
+        font-size: 36px;
+        font-family: serif;
+        font-weight: normal;
+        margin-bottom: 20px;
+        color: #111;
+    }
+    .content-box p {
+        color: #666;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+    .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+    .btn-start, .btn-more {
+        align-self: flex-start;
+        padding: 10px 25px;
+        border: 1px solid #ccc;
+        color: #666;
+        cursor: pointer;
+        font-size: 12px;
+        margin-top: 15px;
+    }
+    .btn-start:hover, .btn-more:hover {
+        border-color: #333;
+        color: #000;
+    }
+    .gallery-section {
+    padding-top: 60px;
+    text-align: center;
+    }
+    .gallery-section h2 {
+        font-size: 36px;
+        font-family: serif;
+        margin-bottom: 40px;
+        color: #111;
+    }
+    .gallery-grid {
+        display: flex;
+        width: 100%;
+    }
+    .gallery-item {
+        width: 25%;
+        height: 250px; 
+    }
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+    .features-section {
+    padding: 80px 0;
+    text-align: center;
+    }
+    .features-section h2 {
+        font-size: 36px;
+        font-family: serif;
+        font-weight: normal;
+        margin-bottom: 50px;
+        color: #111;
+    }
+    .features-grid {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .feature-card {
+        width: 33.333%;
+        padding: 50px 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-right: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+    }
+    .feature-card:nth-child(3n) {
+        border-right: none;
+    }
+    .feature-card:nth-child(n+4) {
+        border-bottom: none;
+    }
+    .feature-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .feature-icon img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .feature-card h3 {
+        font-family: serif;
+        font-size: 18px;
+        margin-bottom: 15px;
+        color: #111;
+    }
+    .feature-card p {
+        color: #666;
+        font-size: 13px;
+        line-height: 1.6;
+        max-width: 260px;
+    }
+    .contact-section {
+    padding: 80px 20px 60px;
+    max-width: 800px;
+    margin: 0 auto;
+    }
+    .contact-section h2 {
+        text-align: center;
+        font-size: 36px;
+        font-family: serif;
+        font-weight: normal;
+        margin-bottom: 40px;
+        color: #111;
+    }
+    .form-row {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 25px;
+    }
+    .form-group {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .form-group.full-width {
+        margin-bottom: 25px;
+    }
+    .form-group label {
+        font-size: 13px;
+        font-weight: bold;
+        color: #333;
+    }
+    .form-group input, 
+    .form-group select, 
+    .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #e0e0e0;
+        border-radius: 3px;
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        background: #fff;
+    }
+    .form-group textarea {
+        resize: vertical;
+    }
+    .form-radios {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        margin-bottom: 25px;
+        font-size: 13px;
+    }
+    .form-radios span {
+        font-weight: bold;
+        color: #333;
+    }
+    .form-radios label {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        cursor: pointer;
+        color: #555;
+    }
+    .form-footer-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .checkbox-label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: bold;
+        color: #333;
+        cursor: pointer;
+    }
+    .btn-submit {
+        padding: 10px 35px;
+        border: 1px solid #ccc;
+        color: #666;
+        cursor: pointer;
+        font-size: 12px;
+        border-radius: 3px;
+    }
+    .btn-submit:hover {
+        border-color: #333;
+        color: #000;
+    }
+    footer {
+        padding: 50px 0 30px;
+        text-align: center;
+        border-top: 1px solid #f0f0f0;
+    }
+    .footer-icons {
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .copyright {
+        font-size: 11px;
+        color: #999;
+        letter-spacing: 1.5px;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <div class="nav-left">
+            <h5 class="logo">TOUR-GUIDE</h5>
+            <ul class="nav-links">
+                <li><a href="#">Stories</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Write to us</a></li>
+            </ul>
+        </div>
+        <div class="social-icons">
+            <img src="./twitter-128.png" alt="Twitter">
+            <img src="./facebook-128.png" alt="Facebook">
+            <img src="./instagram-2-128.png" alt="Instagram">
+            <img src="./youtube-128.png" alt="YouTube">
+            <img src="./gmail-128.png" alt="Gmail">
+        </div>
+    </header>    
+    <main class="flex-section">
+    <div class="content-box box-50">
+        <h1>Let's hit the road</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur as adipiscing elit. Fusce blandit vulputate elit interdum.Nam quis orci id erat viverra mollis ac at nisl. Duis blandit mollis turpis, vehicula turpis.</p>
+        <p>Ut id risus metus. Vestibulum dictum, nibh eget aliquam blandit, eros augue condimentum ligula, ut bibendum mauris sem eu dolor.</p>
+        <button class="btn-start">START</button>
+    </div>
+    <div class="image-box box-50">
+        <img src="./Знімок екрана 2026-08-28 201522.png" alt="Campfire">
+    </div>
+</main>
+<section class="flex-section">
+    <div class="image-box box-25">
+        <img src="./Знімок екрана 2026-08-28 203526.png" alt="Bonfire">
+    </div>
+    <div class="content-box box-75">
+        <h2>Story</h2>
+        <p>Maecenas in cursus elit, eget interdum tortor. Vestibulum cursus quis dui nec commodo. Sed convallis nisi metus, sit amet pulvinar risus mollis ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sed orci et est iaculis egestas. Quisque rutrum, nunc eget imperdiet volutpat, urna tellus dignissim turpis, ac rhoncus tortor mi sit amet lorem.</p>
+        <button class="btn-more">MORE</button>
+    </div>
+</section>
+<section class="flex-section">
+    <div class="content-box box-75">
+        <h2>Story</h2>
+        <p>Maecenas in cursus elit, eget interdum tortor. Vestibulum cursus quis dui nec commodo. Sed convallis nisi metus, sit amet pulvinar risus mollis ut. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse sed orci et est iaculis egestas. Quisque rutrum, nunc eget imperdiet volutpat, urna tellus dignissim turpis, ac rhoncus tortor mi sit amet lorem.</p>
+        <button class="btn-more">MORE</button>
+    </div>
+    <div class="image-box box-25">
+        <img src="./Знімок екрана 2026-08-31 164016.png" alt="Lantern">
+    </div>
+</section>
+<section class="gallery-section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="./Знімок екрана 2026-08-31 165312.png" alt="Tent in mountains">
+        </div>
+        <div class="gallery-item">
+            <img src="./Знімок екрана 2026-08-31 165335.png" alt="Cooking over fire">
+        </div>
+        <div class="gallery-item">
+            <img src="./Знімок екрана 2026-08-31 165401.png" alt="Night sky tent">
+        </div>
+        <div class="gallery-item">
+            <img src="./Знімок екрана 2026-08-31 165419.png" alt="Crafts">
+        </div>
+    </div>
+</section>
+<section class="features-section">
+    <h2>Features</h2>
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./airplane-48.png" alt="Plane"></div>
+            <h3>One</h3>
+            <p>Duis vel erat odio. Duis sed elementum magna, vel egestas dui.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./map_marker-48.png" alt="Map"></div>
+            <h3>Two</h3>
+            <p>Cras imperdiet augue et euismod mollis.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./movie-48.png" alt="Clapperboard"></div>
+            <h3>Three</h3>
+            <p>Phasellus sit amet lacus orci. Aliquam accumsan aliquet urna eget commodo.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./alarm_clock-48.png" alt="Clock"></div>
+            <h3>Four</h3>
+            <p>Vestibulum consequat felis mi, ut blandit arcu commodo vel.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./face-48.png" alt="Scan"></div>
+            <h3>Five</h3>
+            <p>Nullam nec elit nec augue commodo ultricies ut ac lorem.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon"><img src="./genius-48.png" alt="Atom"></div>
+            <h3>Six</h3>
+            <p>Donec mollis massa id lectus fermentum tempor. Nulla finibus massa ex.</p>
+        </div>
+    </div>
+</section>
+<section class="contact-section">
+    <h2>Write to us</h2>
+    <form class="contact-form">
+        <!-- Поля в один рядок -->
+        <div class="form-row">
+            <div class="form-group">
+                <label>Name:</label>
+                <input type="text">
+            </div>
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email">
+            </div>
+            <div class="form-group">
+                <label>Phone:</label>
+                <input type="tel">
+            </div>
+        </div>
+        <div class="form-radios">
+            <span>Contact me via:</span>
+            <label><input type="radio" name="contact" value="email"> Email</label>
+            <label><input type="radio" name="contact" value="phone"> Phone</label>
+            <label><input type="radio" name="contact" value="telegram"> Telegram</label>
+        </div>
+        <div class="form-group full-width">
+            <label>Topic:</label>
+            <select>
+                <option>Post my story</option>
+                <option>General question</option>
+            </select>
+        </div>
+        <div class="form-group full-width">
+            <label>Message:</label>
+            <textarea rows="6"></textarea>
+        </div>
+        <div class="form-footer-row">
+            <label class="checkbox-label">
+                <input type="checkbox"> I am a human
+            </label>
+            <button type="submit" class="btn-submit">SEND</button>
+        </div>
+    </form>
+</section>
+<footer>
+    <div class="social-icons footer-icons">
+        <img src="./twitter-128.png" alt="Twitter">
+        <img src="./facebook-128.png" alt="Facebook">
+        <img src="./instagram-2-128.png" alt="Instagram">
+        <img src="./youtube-128.png" alt="YouTube">
+        <img src="./gmail-128.png" alt="Gmail">
+    </div>
+    <p class="copyright">UNTITLED 2019</p>
+</footer>
+</body>
+</html>

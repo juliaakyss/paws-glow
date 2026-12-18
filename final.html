@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Guide</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      color: #333;
+      background-color: #fff;
+    }
+
+    /* Header Navigation */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #fff;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .logo {
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 14px;
+      text-decoration: none;
+      color: #000;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #666;
+      font-size: 13px;
+      font-family: sans-serif;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-links a {
+      color: #333;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      min-height: calc(100vh - 65px);
+    }
+
+    .hero-content {
+      flex: 1;
+      padding: 80px 60px 40px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .hero-content h1 {
+      font-size: 48px;
+      font-weight: normal;
+      margin-bottom: 30px;
+      color: #222;
+    }
+
+    .hero-content p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #555;
+      max-width: 440px;
+      margin-bottom: 20px;
+      font-family: 'Georgia', serif;
+    }
+
+    .btn-start {
+      margin-top: 20px;
+      padding: 10px 24px;
+      background: transparent;
+      border: 1px solid #ccc;
+      color: #555;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      text-transform: uppercase;
+      font-family: sans-serif;
+      transition: all 0.2s ease;
+    }
+
+    .btn-start:hover {
+      border-color: #000;
+      color: #000;
+    }
+
+    .hero-image {
+      flex: 1;
+      background-image: url('https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-content {
+        padding: 40px 20px;
+      }
+      .hero-image {
+        min-height: 300px;
+      }
+      header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-left">
+      <a href="#" class="logo">Tour-Guide</a>
+      <ul class="nav-links">
+        <li><a href="#">Stories</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Write to us</a></li>
+      </ul>
+    </div>
+    <div class="social-links">
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#"><i class="fa-regular fa-envelope"></i></a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-content">
+      <h1>Let's hit the road</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur as adipiscing elit. Fusce blandit vulputate elit interdum.Nam quis orci id erat viverra mollis ac at nisl. Duis blandit mollis turpis, vehicula turpis.</p>
+      <p>Ut id risus metus. Vestibulum dictum, nibh eget aliquam blandit, eros augue condimentum ligula, ut bibendum mauris sem eu dolor.</p>
+      <button class="btn-start">Start</button>
+    </div>
+    <div class="hero-image"></div>
+  </main>
+
+</body>
+</html>

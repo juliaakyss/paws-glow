@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #winter li{
+            list-style-image: url(./winter_16.png);
+        }
+        #spring li{
+            list-style-image: url(./spring_16.png);
+        }
+        #summer li{
+            list-style-image: url(./summer_16.png);
+        }
+        #autumn li{
+            list-style-image: url(./autumn_16.png);
+        }
+        #seasons > li::marker{
+            content:'>  ';
+        }
+
+    </style>
+</head>
+<body>
+    <h3>Seasons</h3>
+<ul id="seasons">
+    <li id="winter">Winter
+        <ul>
+        <li>December</li>
+        <li>January</li>
+        <li>February</li>
+    </ul>
+    </li>
+    <li id="spring">Spring
+        <ul>
+            <li>March</li>
+            <li>April</li>
+            <li>May</li>
+        </ul>
+    </li>
+    <li id="summer">Summer
+        <ul>
+            <li>June</li>
+            <li>July</li>
+            <li>August</li>
+        </ul>
+    </li>
+    <li id="autumn">Autumn
+        <ul>
+            <li>September</li>
+            <li>October</li>
+            <li>November</li>
+        </ul>
+    </li>
+</ul>
+
+
+
+</body>
+</html>

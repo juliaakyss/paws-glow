@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws&Glow</title>
+    <link rel="stylesheet" href="web_project.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#">
+            <img src="лого_paws_glow.png" alt="Логотип Paws&Glow">
+        </a>
+        <input class="nav-toggle" type="checkbox" id="nav-toggle">
+        <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+            <span></span>
+        </label>
+        <nav class="nav">
+            <a href="#about">Про нас</a>
+            <a href="#services">Послуги</a>
+            <a href="#pricing">Прайс</a>
+            <a href="#footer">Контакти</a>
+        </nav>
+        <a class="btn btn-header" href="#booking">Зв'язатись</a>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>ГРУМІНГ САЛОН<br>ЛЬВІВ</h1>
+                    <p>Професійний догляд, стрижка та любов до ваших хвостиків.</p>
+                    <div class="hero-btn-wrapper">
+                        <a class="btn btn-main" href="#booking">Записатись</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="hero-video">
+            <video class="hero-video__media" 
+                   src="dog_video.mp4" 
+                   poster="собака_відгуки.jpg" 
+                   autoplay 
+                   muted 
+                   loop 
+                   playsinline>
+            </video>
+            <div class="hero-container hero-video__inner">
+                <div class="hero-content">
+                    <h2>Атмосфера, у яку хочеться повертатись</h2>
+                    <p>Турбота та затишок для кожного пухнастого гостя.</p>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <h2>Про нас</h2>
+            <div class="about-grid">
+                <div class="about-col">
+                    <div class="feature-card">Ізольований простір</div>
+                    <div class="feature-card">Повна увага майстра</div>
+                    <div class="feature-card">Стерильні інструменти</div>
+                </div>
+                <div class="about-center">
+                    <div class="dog-photo-placeholder">
+                        <img src="собака_кружечок.jpe" alt="Собака в святковому ковпачку" loading="lazy" decoding="async">
+                    </div>
+                </div>
+                <div class="about-col">
+                    <div class="feature-card">Преміум-косметика</div>
+                    <div class="feature-card">Здоровий блиск шерсті</div>
+                    <div class="feature-card">Поради щодо догляду</div>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="services">
+            <h2>Послуги</h2>
+            <div class="services-list">
+                <article class="service-card">
+                    <h3>Комплексний догляд</h3>
+                    <ul>
+                        <li>◆ вичісування</li>
+                        <li>◆ купання професійною косметикою</li>
+                        <li>◆ сушка феном</li>
+                        <li>◆ підстригання кігтів</li>
+                        <li>◆ чищення вушок</li>
+                        <li>◆ стрижка на вибір</li>
+                    </ul>
+                    <a href="#booking" class="btn service-card__btn">Записатись</a>
+                </article>
+                <article class="service-card service-card--featured">
+                    <span class="service-card__badge">Найпопулярніший</span>
+                    <h3>Експрес - линька</h3>
+                    <ul>
+                        <li>◆ чистка вух та очей</li>
+                        <li>◆ попереднє вичісування</li>
+                        <li>◆ миття шампунем проти линьки</li>
+                        <li>◆ обгортання</li>
+                        <li>◆ видування компресором</li>
+                        <li>◆ фінальне вичісування</li>
+                    </ul>
+                    <a href="#booking" class="btn service-card__btn">Записатись</a>
+                </article>
+                <article class="service-card">
+                    <h3>Гігієнічний комплекс</h3>
+                    <ul>
+                        <li>◆ вичісування</li>
+                        <li>◆ купання професійною косметикою</li>
+                        <li>◆ сушка феном</li>
+                        <li>◆ підстригання кігтів</li>
+                        <li>◆ чищення вушок</li>
+                        <li>◆ окантовка контурів лап, вух та живота</li>
+                    </ul>
+                    <a href="#booking" class="btn service-card__btn">Записатись</a>
+                </article>
+            </div>
+        </section>
+        <section id="pricing" class="pricing">
+            <h2>Прайс</h2>
+            <div class="price-table-wrapper">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Послуги</th>
+                            <th>До 8 кг</th>
+                            <th>8 - 15 кг</th>
+                            <th>15 - 30 кг</th>
+                            <th>30 - 40 кг</th>
+                            <th>40 + кг</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Комплексний<br>догляд</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Експрес-<br>линька</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Гігієнічний<br>комплекс</td>
+                            <td colspan="2">1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                            <td>1500 грн</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="booking" class="booking-section">
+            <div class="booking-card">
+                <form class="booking-form" action="#" method="post" enctype="multipart/form-data">
+                    <div class="booking-left">
+                        <h2>Реєстрація</h2>
+                        <div class="select-wrapper">
+                            <select name="procedure" class="form-control form-select" required>
+                                <option value="" disabled selected>Обрати процедуру</option>
+                                <option value="complex">Комплексний догляд</option>
+                                <option value="express">Експрес-линька</option>
+                                <option value="hygiene">Гігієнічний комплекс</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select name="day" class="form-control form-select" required>
+                                <option value="" disabled selected>Обрати день</option>
+                                <option value="mon">Понеділок</option>
+                                <option value="tue">Вівторок</option>
+                                <option value="wed">Середа</option>
+                                <option value="thu">Четвер</option>
+                                <option value="fri">П'ятниця</option>
+                                <option value="sat">Субота</option>
+                                <option value="sun">Неділя</option>
+                            </select>
+                        </div>
+                        <input type="tel" name="phone" class="form-control" placeholder="Телефон:" required>
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            <span>Я погоджуюсь на обробку персональних даних</span>
+                        </label>
+                        <button type="submit" class="btn-submit">Записатись</button>
+                    </div>
+                    <div class="booking-right">
+                        <label for="pet-photo" class="photo-upload-box" tabindex="0">
+                            <span>Фото улюбленця:</span>
+                            <input type="file" id="pet-photo" name="pet_photo" accept="image/*" hidden>
+                        </label>
+                        <input type="text" name="pet_name" class="form-control form-control--small" placeholder="Ім'я улюбленця:" required>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section class="reviews">
+            <div class="reviews-grid">
+                <div class="reviews-col">
+                    <h2>Відгуки</h2>                   
+                    <div class="review-item">
+                        <div class="review-avatar">
+                            <img src="user_photo.png" alt="Користувач">
+                        </div>
+                        <span>Найкращий грумінг у місті!</span>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-avatar">
+                            <img src="user_photo.png" alt="Користувач">
+                        </div>
+                        <span>Дуже затишно й стерильно</span>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-avatar">
+                            <img src="user_photo.png" alt="Користувач">
+                        </div>
+                        <span>Без стресу та сліз</span>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-avatar">
+                            <img src="user_photo.png" alt="Користувач">
+                        </div>
+                        <span>Ідеальний результат!</span>
+                    </div>
+                </div>
+                <div class="review-photo-box">
+                    <img src="собака_відгуки.jpg" alt="Собачка" class="review-dog-img" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer" class="footer">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <div class="footer-icon">
+                    <img src="akar-icons--instagram-fill.png" alt="Instagram">
+                </div>
+                <span>paw_glow</span>
+            </div>
+            <div class="footer-item">
+                <div class="footer-icon">
+                    <img src="akar-icons--location.png" alt="Локація">
+                </div>
+                <span>Location</span>
+            </div>
+            <div class="footer-item">
+                <div class="footer-icon">
+                    <img src="ant-design--phone-outlined.png" alt="Телефон">
+                </div>
+                <span>+380975412204</span>
+            </div>
+            <div class="footer-item">
+                <div class="footer-icon">
+                    <img src="ic--outline-privacy-tip.png" alt="Конфіденційність">
+                </div>
+                <span>Privacy policy</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
